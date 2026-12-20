@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOGETHER</title>
+<meta http-equiv="refresh" content="0;url=https://quiz-gsm-sunset-brighton.trycloudflare.com/">
+<style>
+  html,body{height:100%;margin:0}
+  body{display:grid;place-items:center;background:#14111b;color:#f4eee5;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px}
+  a{color:#c9b8ff}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c9b8ff;margin-right:8px;animation:p 1s infinite alternate}
+  @keyframes p{from{opacity:.25}to{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.dot{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <p><span class="dot"></span>Opening TOGETHER&hellip;</p>
+  <p><a id="go" href="https://quiz-gsm-sunset-brighton.trycloudflare.com/">Continue to TOGETHER</a></p>
+</main>
+<script>
+(function () {
+  var TARGET = "https://quiz-gsm-sunset-brighton.trycloudflare.com";
+  var BASE = "/together-live";
+  var p = location.pathname;
+  if (p.indexOf(BASE) === 0) p = p.slice(BASE.length);
+  if (!p || p === "/" || p === "/index.html" || p === "/404.html") p = "/";
+  var dest = TARGET + p + location.search + location.hash;
+  var a = document.getElementById("go");
+  if (a) a.href = dest;
+  location.replace(dest);
+})();
+</script>
+</body>
+</html>
